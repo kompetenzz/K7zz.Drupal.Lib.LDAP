@@ -1,0 +1,5 @@
+name: 'K7zz LDAP Lib'
+type: module
+description: 'Generic LDAP client library for reading and querying directory attributes.'
+package: Custom
+core_version_requirement: ^10 || ^11
